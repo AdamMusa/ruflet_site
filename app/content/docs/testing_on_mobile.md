@@ -5,7 +5,7 @@ Mobile is Ruflet's default target for local development.
 ## Install the Ruflet mobile client
 
 - ![iOS](/assets/platform_ios.svg) **iOS:** download [Ruflet Explorer on the App Store](https://apps.apple.com/us/app/ruflet-explorer/id6762528151).
-- ![Android](/assets/platform_android.svg) **Android:** download the Android client from the [Ruflet releases page](https://github.com/AdamMusa/Ruflet/releases).
+- ![Android](/assets/platform_android.svg) **Android:** download [Ruflet Explorer on Google Play](https://play.google.com/store/apps/details?id=com.izeesoft.rufletexplorer).
 
 ## Run your app
 

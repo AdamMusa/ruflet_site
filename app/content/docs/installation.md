@@ -21,10 +21,11 @@ packages.
 
 ## Mobile development client
 
-Install Ruflet Explorer to connect to `ruflet run` during mobile development:
+Install Ruflet Explorer to connect to `ruflet run` during mobile development.
+To download it, head to your platform's store:
 
-- [Ruflet Explorer for iOS](https://apps.apple.com/us/app/ruflet-explorer/id6762528151)
-- Android builds are available from the [Ruflet releases](https://github.com/AdamMusa/Ruflet/releases)
+- ![iOS](/assets/platform_ios.svg) **iOS:** [Ruflet Explorer on the App Store](https://apps.apple.com/us/app/ruflet-explorer/id6762528151)
+- ![Android](/assets/platform_android.svg) **Android:** [Ruflet Explorer on Google Play](https://play.google.com/store/apps/details?id=com.izeesoft.rufletexplorer)
 
 You do not need Ruflet Explorer for `--web`, `--desktop`, or packaged builds.
 
